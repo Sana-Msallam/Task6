@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple E-commerce Store</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav >
+            <h1 class="logo">My Store</h1>
+            <a href="admin.html" class="dashboard-btn">Dashboard</a>
+        </nav>
+    </header>
+
+    <hr>
+    <div class="controls">
+        <input type="text" id="search" placeholder="search product by name">
+        <select  id="categoryFilter">
+            <option value="all"> All</option>
+            <option value="clothes"> Clothes</option>
+            <option value="electronics"> Electronics</option>
+        </select>
+        <select id="priceSort">
+            <option value="none">Price Sort</option>
+            <option value="asc">From low to high</option>
+            <option value="desc">From high to low</option>
+            </select>
+    </div>
+    <div class="products" id="productList">
+
+    </div>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
